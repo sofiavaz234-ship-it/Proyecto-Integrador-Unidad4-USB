@@ -1,4 +1,4 @@
-// Proyecto Integrador Unidad 4 - Estacion de monitoreo (Modulo C)
+// Proyecto Integrador Unidad 4 - Estacion de monitoreo 
 // Materia: Lenguajes de Interfaz - Unidad 4
 // Alumnas: Natalia Lopez Ibarra y Frida Sofia Vega Vazquez
 // Horario: 9:00 - 10:00 am y 8:00 - 9:00 am
