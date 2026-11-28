@@ -1,6 +1,6 @@
 # Proyecto Integrador Unidad 4: Estación de Monitoreo (Simulado con USB)
 
-* **Asignatura:** Lenguajes de Interfaz (SCC-1014) — Unidad 4. Programación de dispositivos
+* **Asignatura:** Lenguajes de Interfaz — Unidad 4. Programación de dispositivos
 * **Integrantes:**
   * Natalia López Ibarra (Horario: 9:00 - 10:00 am)
   * Frida Sofía Vega Vázquez (Horario: 8:00 - 9:00 am)
