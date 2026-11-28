@@ -1,5 +1,5 @@
 ; Proyecto Integrador Unidad 4 - Estacion de monitoreo (simulado con USB)
-; Materia: Lenguajes de Interfaz - Unidad 4
+; Materia: Lenguajes de Interfaz (SCC-1014) - Unidad 4
 ; Alumnas: Natalia Lopez Ibarra y Frida Sofia Vega Vazquez
 ; Horario: 9:00 - 10:00 am y 8:00 - 9:00 am
 ; Docente: Dr. Jose Luis Medina Jimenez
@@ -109,7 +109,7 @@ SiguienteLetra:
     inc bl
     cmp bl, 'Z'
     jbe BuscarLetra
-    mov mascaraBase, ecx
+   
 
 PausaDetectar:
     mov eax, 400
@@ -153,28 +153,27 @@ Limp:
 MostrarEstado ENDP
 
 CargarArchivo PROC
-    push ecx
-    push edi
+    push ecx                
+    push edi                
     call OpenInputFile
     pop edi
-    pop ecx
+    pop ecx                
     cmp eax, INVALID_HANDLE_VALUE
     je FalloCarga
 
     mov hArchivo, eax
-    mov edx, edi
+    mov edx, edi            
     call ReadFromFile
-    push eax
+    push eax                
     mov eax, hArchivo
     call CloseFile
-    pop eax
+    pop eax                
     mov BYTE PTR [edi + eax], 0
     ret
 FalloCarga:
     mov eax, 0
     ret
 CargarArchivo ENDP
-
 EjecutarSesion PROC
     ; 1. Leer sensor.ini
     mov edx, OFFSET rutaIni
